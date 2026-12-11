@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AppBlocker</string>
+    <string name="accessibility_service_name">应用监控服务</string>
+    <string name="accessibility_service_description">监控前台应用切换，实现定时禁止使用功能</string>
+    <string name="app_list_title">已安装应用</string>
+    <string name="blocked_apps_title">已限制应用</string>
+    <string name="add_blocked_app">添加限制</string>
+    <string name="block_duration">禁止时长(分钟)</string>
+    <string name="start_block">开始限制</string>
+    <string name="stop_block">停止限制</string>
+    <string name="accessibility_permission_required">需要开启无障碍服务权限</string>
+    <string name="usage_stats_permission_required">需要开启应用使用统计权限</string>
+    <string name="open_settings">去设置</string>
+    <string name="no_blocked_apps">暂无限制应用，点击上方添加</string>
+    <string name="app_blocked_toast">该应用已被限制使用</string>
+    <string name="block_time_expired">限制时间已结束</string>
+    <string name="confirm_remove_block">确定移除限制？</string>
+    <string name="remove">移除</string>
+    <string name="cancel">取消</string>
+</resources>
